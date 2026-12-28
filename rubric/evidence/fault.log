@@ -1,0 +1,3 @@
+$ node rubric/audit.mjs --fault
+1280-other 导出编号错配，行 1 期望 "221-D"，实际 "221-A"
+exit 1

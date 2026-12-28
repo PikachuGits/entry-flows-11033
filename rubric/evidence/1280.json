@@ -1,0 +1,767 @@
+[
+  {
+    "name": "all",
+    "width": 1280,
+    "height": 900,
+    "scroll": 1280,
+    "clashes": [],
+    "clipping": [],
+    "metric": "45",
+    "enabled": true,
+    "unit": "%",
+    "empty": false,
+    "current": "全部",
+    "group": "全部",
+    "selected": "",
+    "detail": "优质来源\n    引荐路径\n    221-B　行业精选80%\n    有效会话 40 次　·　到站会话 50 次",
+    "points": [
+      {
+        "id": "221-A",
+        "a": 24,
+        "b": 60,
+        "selected": false,
+        "x": 850.16,
+        "y": 282.39,
+        "shape": "<g data-id=\"221-A\" tabindex=\"0\" role=\"button\" aria-pressed=\"false\" aria-label=\"221-A 工具目录，24，60\" data-a=\"24\" data-b=\"60\"><title>221-A · 工具目录　24 / 60</title><rect x=\"0\" y=\"2\" width=\"290.72\" height=\"46\" rx=\"4\" fill=\"transparent\" class=\"hit target\"></rect><path d=\"M290.72,25C438.86,25 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"8.4\" opacity=\".43\"></path>\n   <path d=\"M290.72,25C438.86,25 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"1.5\" stroke-dasharray=\"3 6\"></path><rect x=\"2\" y=\"30\" width=\"268.72\" height=\"5\" rx=\"4\" fill=\"var(--line)\" class=\"\"></re"
+      },
+      {
+        "id": "221-B",
+        "a": 40,
+        "b": 50,
+        "selected": false,
+        "x": 850.16,
+        "y": 332.38,
+        "shape": "<g data-id=\"221-B\" tabindex=\"0\" role=\"button\" aria-pressed=\"false\" aria-label=\"221-B 行业精选，40，50\" data-a=\"40\" data-b=\"50\"><title>221-B · 行业精选　40 / 50</title><rect x=\"0\" y=\"52\" width=\"290.72\" height=\"46\" rx=\"4\" fill=\"transparent\" class=\"hit target\"></rect><path d=\"M290.72,75C438.86,75 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"7\" opacity=\".43\"></path>\n   <path d=\"M290.72,75C438.86,75 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"1.5\" stroke-dasharray=\"3 6\"></path><rect x=\"2\" y=\"80\" width=\"268.72\" height=\"5\" rx=\"4\" fill=\"var(--line)\" class=\"\"></rec"
+      },
+      {
+        "id": "221-C",
+        "a": 16,
+        "b": 90,
+        "selected": false,
+        "x": 850.16,
+        "y": 382.38,
+        "shape": "<g data-id=\"221-C\" tabindex=\"0\" role=\"button\" aria-pressed=\"false\" aria-label=\"221-C 产品索引，16，90\" data-a=\"16\" data-b=\"90\"><title>221-C · 产品索引　16 / 90</title><rect x=\"0\" y=\"102\" width=\"290.72\" height=\"46\" rx=\"4\" fill=\"transparent\" class=\"hit target\"></rect><path d=\"M290.72,125C438.86,125 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"12.6\" opacity=\".43\"></path>\n   <path d=\"M290.72,125C438.86,125 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"1.5\" stroke-dasharray=\"3 6\"></path><rect x=\"2\" y=\"130\" width=\"268.72\" height=\"5\" rx=\"4\" fill=\"var(--line)\" class"
+      },
+      {
+        "id": "221-D",
+        "a": 30,
+        "b": 50,
+        "selected": false,
+        "x": 850.16,
+        "y": 432.37,
+        "shape": "<g data-id=\"221-D\" tabindex=\"0\" role=\"button\" aria-pressed=\"false\" aria-label=\"221-D 伙伴周刊，30，50\" data-a=\"30\" data-b=\"50\"><title>221-D · 伙伴周刊　30 / 50</title><rect x=\"0\" y=\"152\" width=\"290.72\" height=\"46\" rx=\"4\" fill=\"transparent\" class=\"hit target\"></rect><path d=\"M290.72,175C438.86,175 429.86,125 587,125\" stroke=\"var(--alt)\" fill=\"none\" stroke-width=\"7\" opacity=\".43\"></path>\n   <path d=\"M290.72,175C438.86,175 429.86,125 587,125\" stroke=\"var(--alt)\" fill=\"none\" stroke-width=\"1.5\" stroke-dasharray=\"3 6\"></path><rect x=\"2\" y=\"180\" width=\"268.72\" height=\"5\" rx=\"4\" fill=\"var(--line)\" class=\"\"></rec"
+      },
+      {
+        "id": "221-E",
+        "a": 25,
+        "b": 50,
+        "selected": false,
+        "x": 850.16,
+        "y": 482.36,
+        "shape": "<g data-id=\"221-E\" tabindex=\"0\" role=\"button\" aria-pressed=\"false\" aria-label=\"221-E 共创社区，25，50\" data-a=\"25\" data-b=\"50\"><title>221-E · 共创社区　25 / 50</title><rect x=\"0\" y=\"202\" width=\"290.72\" height=\"46\" rx=\"4\" fill=\"transparent\" class=\"hit target\"></rect><path d=\"M290.72,225C438.86,225 429.86,125 587,125\" stroke=\"var(--alt)\" fill=\"none\" stroke-width=\"7\" opacity=\".43\"></path>\n   <path d=\"M290.72,225C438.86,225 429.86,125 587,125\" stroke=\"var(--alt)\" fill=\"none\" stroke-width=\"1.5\" stroke-dasharray=\"3 6\"></path><rect x=\"2\" y=\"230\" width=\"268.72\" height=\"5\" rx=\"4\" fill=\"var(--line)\" class=\"\"></rec"
+      }
+    ],
+    "rows": [
+      {
+        "id": "221-A",
+        "active": false,
+        "text": "221-A工具目录 · 目录站",
+        "a": 24,
+        "b": 60,
+        "metric": "40%"
+      },
+      {
+        "id": "221-B",
+        "active": false,
+        "text": "221-B行业精选 · 目录站",
+        "a": 40,
+        "b": 50,
+        "metric": "80%"
+      },
+      {
+        "id": "221-C",
+        "active": false,
+        "text": "221-C产品索引 · 目录站",
+        "a": 16,
+        "b": 90,
+        "metric": "17.78%"
+      },
+      {
+        "id": "221-D",
+        "active": false,
+        "text": "221-D伙伴周刊 · 合作站",
+        "a": 30,
+        "b": 50,
+        "metric": "60%"
+      },
+      {
+        "id": "221-E",
+        "active": false,
+        "text": "221-E共创社区 · 合作站",
+        "a": 25,
+        "b": 50,
+        "metric": "50%"
+      }
+    ]
+  },
+  {
+    "name": "first",
+    "width": 1280,
+    "height": 900,
+    "scroll": 1280,
+    "clashes": [],
+    "clipping": [],
+    "metric": "40",
+    "enabled": true,
+    "unit": "%",
+    "empty": false,
+    "current": "目录站",
+    "group": "目录站",
+    "selected": "",
+    "detail": "优质来源\n    引荐路径\n    221-B　行业精选80%\n    有效会话 40 次　·　到站会话 50 次",
+    "points": [
+      {
+        "id": "221-A",
+        "a": 24,
+        "b": 60,
+        "selected": false,
+        "x": 850.16,
+        "y": 299.06,
+        "shape": "<g data-id=\"221-A\" tabindex=\"0\" role=\"button\" aria-pressed=\"false\" aria-label=\"221-A 工具目录，24，60\" data-a=\"24\" data-b=\"60\"><title>221-A · 工具目录　24 / 60</title><rect x=\"0\" y=\"2\" width=\"290.72\" height=\"79.33333333333333\" rx=\"4\" fill=\"transparent\" class=\"hit target\"></rect><path d=\"M290.72,41.666666666666664C438.86,41.666666666666664 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"12.6\" opacity=\".43\"></path>\n   <path d=\"M290.72,41.666666666666664C438.86,41.666666666666664 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"1.5\" stroke-dasharray=\"3 6\"></path><rec"
+      },
+      {
+        "id": "221-B",
+        "a": 40,
+        "b": 50,
+        "selected": false,
+        "x": 850.16,
+        "y": 382.38,
+        "shape": "<g data-id=\"221-B\" tabindex=\"0\" role=\"button\" aria-pressed=\"false\" aria-label=\"221-B 行业精选，40，50\" data-a=\"40\" data-b=\"50\"><title>221-B · 行业精选　40 / 50</title><rect x=\"0\" y=\"85.33333333333334\" width=\"290.72\" height=\"79.33333333333333\" rx=\"4\" fill=\"transparent\" class=\"hit target\"></rect><path d=\"M290.72,125C438.86,125 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"10.5\" opacity=\".43\"></path>\n   <path d=\"M290.72,125C438.86,125 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"1.5\" stroke-dasharray=\"3 6\"></path><rect x=\"2\" y=\"130\" width=\"268.72\" height=\"5\" rx"
+      },
+      {
+        "id": "221-C",
+        "a": 16,
+        "b": 90,
+        "selected": false,
+        "x": 850.16,
+        "y": 465.7,
+        "shape": "<g data-id=\"221-C\" tabindex=\"0\" role=\"button\" aria-pressed=\"false\" aria-label=\"221-C 产品索引，16，90\" data-a=\"16\" data-b=\"90\"><title>221-C · 产品索引　16 / 90</title><rect x=\"0\" y=\"168.66666666666666\" width=\"290.72\" height=\"79.33333333333333\" rx=\"4\" fill=\"transparent\" class=\"hit target\"></rect><path d=\"M290.72,208.33333333333331C438.86,208.33333333333331 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"18.9\" opacity=\".43\"></path>\n   <path d=\"M290.72,208.33333333333331C438.86,208.33333333333331 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"1.5\" stroke-dasharray="
+      }
+    ],
+    "rows": [
+      {
+        "id": "221-A",
+        "active": false,
+        "text": "221-A工具目录 · 目录站",
+        "a": 24,
+        "b": 60,
+        "metric": "40%"
+      },
+      {
+        "id": "221-B",
+        "active": false,
+        "text": "221-B行业精选 · 目录站",
+        "a": 40,
+        "b": 50,
+        "metric": "80%"
+      },
+      {
+        "id": "221-C",
+        "active": false,
+        "text": "221-C产品索引 · 目录站",
+        "a": 16,
+        "b": 90,
+        "metric": "17.78%"
+      }
+    ]
+  },
+  {
+    "name": "pick",
+    "width": 1280,
+    "height": 900,
+    "scroll": 1280,
+    "clashes": [],
+    "clipping": [],
+    "metric": "40",
+    "enabled": true,
+    "unit": "%",
+    "empty": false,
+    "current": "目录站",
+    "group": "目录站",
+    "selected": "221-B",
+    "detail": "选中引荐页\n    取消选择\n    221-B　行业精选80%\n    有效会话 40 次　·　到站会话 50 次",
+    "points": [
+      {
+        "id": "221-A",
+        "a": 24,
+        "b": 60,
+        "selected": false,
+        "x": 850.16,
+        "y": 299.06,
+        "shape": "<g data-id=\"221-A\" tabindex=\"0\" role=\"button\" aria-pressed=\"false\" aria-label=\"221-A 工具目录，24，60\" data-a=\"24\" data-b=\"60\"><title>221-A · 工具目录　24 / 60</title><rect x=\"0\" y=\"2\" width=\"290.72\" height=\"79.33333333333333\" rx=\"4\" fill=\"transparent\" class=\"hit target\"></rect><path d=\"M290.72,41.666666666666664C438.86,41.666666666666664 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"12.6\" opacity=\".43\"></path>\n   <path d=\"M290.72,41.666666666666664C438.86,41.666666666666664 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"1.5\" stroke-dasharray=\"3 6\"></path><rec"
+      },
+      {
+        "id": "221-B",
+        "a": 40,
+        "b": 50,
+        "selected": true,
+        "x": 850.16,
+        "y": 382.38,
+        "shape": "<g data-id=\"221-B\" tabindex=\"0\" role=\"button\" aria-pressed=\"true\" aria-label=\"221-B 行业精选，40，50\" data-a=\"40\" data-b=\"50\"><title>221-B · 行业精选　40 / 50</title><rect x=\"0\" y=\"85.33333333333334\" width=\"290.72\" height=\"79.33333333333333\" rx=\"4\" fill=\"transparent\" class=\"hit target\"></rect><path d=\"M290.72,125C438.86,125 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"10.5\" opacity=\".43\"></path>\n   <path d=\"M290.72,125C438.86,125 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"1.5\" stroke-dasharray=\"3 6\"></path><rect x=\"2\" y=\"130\" width=\"268.72\" height=\"5\" rx="
+      },
+      {
+        "id": "221-C",
+        "a": 16,
+        "b": 90,
+        "selected": false,
+        "x": 850.16,
+        "y": 465.7,
+        "shape": "<g data-id=\"221-C\" tabindex=\"0\" role=\"button\" aria-pressed=\"false\" aria-label=\"221-C 产品索引，16，90\" data-a=\"16\" data-b=\"90\"><title>221-C · 产品索引　16 / 90</title><rect x=\"0\" y=\"168.66666666666666\" width=\"290.72\" height=\"79.33333333333333\" rx=\"4\" fill=\"transparent\" class=\"hit target\"></rect><path d=\"M290.72,208.33333333333331C438.86,208.33333333333331 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"18.9\" opacity=\".43\"></path>\n   <path d=\"M290.72,208.33333333333331C438.86,208.33333333333331 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"1.5\" stroke-dasharray="
+      }
+    ],
+    "rows": [
+      {
+        "id": "221-A",
+        "active": false,
+        "text": "221-A工具目录 · 目录站",
+        "a": 24,
+        "b": 60,
+        "metric": "40%"
+      },
+      {
+        "id": "221-B",
+        "active": true,
+        "text": "221-B行业精选 · 目录站",
+        "a": 40,
+        "b": 50,
+        "metric": "80%"
+      },
+      {
+        "id": "221-C",
+        "active": false,
+        "text": "221-C产品索引 · 目录站",
+        "a": 16,
+        "b": 90,
+        "metric": "17.78%"
+      }
+    ]
+  },
+  {
+    "name": "other",
+    "width": 1280,
+    "height": 900,
+    "scroll": 1280,
+    "clashes": [],
+    "clipping": [],
+    "metric": "55",
+    "enabled": true,
+    "unit": "%",
+    "empty": false,
+    "current": "合作站",
+    "group": "合作站",
+    "selected": "",
+    "detail": "优质来源\n    引荐路径\n    221-D　伙伴周刊60%\n    有效会话 30 次　·　到站会话 50 次",
+    "points": [
+      {
+        "id": "221-D",
+        "a": 30,
+        "b": 50,
+        "selected": false,
+        "x": 850.16,
+        "y": 319.89,
+        "shape": "<g data-id=\"221-D\" tabindex=\"0\" role=\"button\" aria-pressed=\"false\" aria-label=\"221-D 伙伴周刊，30，50\" data-a=\"30\" data-b=\"50\"><title>221-D · 伙伴周刊　30 / 50</title><rect x=\"0\" y=\"2\" width=\"290.72\" height=\"121\" rx=\"4\" fill=\"transparent\" class=\"hit target\"></rect><path d=\"M290.72,62.5C438.86,62.5 429.86,125 587,125\" stroke=\"var(--alt)\" fill=\"none\" stroke-width=\"21\" opacity=\".43\"></path>\n   <path d=\"M290.72,62.5C438.86,62.5 429.86,125 587,125\" stroke=\"var(--alt)\" fill=\"none\" stroke-width=\"1.5\" stroke-dasharray=\"3 6\"></path><rect x=\"2\" y=\"67.5\" width=\"268.72\" height=\"5\" rx=\"4\" fill=\"var(--line)\" class=\"\">"
+      },
+      {
+        "id": "221-E",
+        "a": 25,
+        "b": 50,
+        "selected": false,
+        "x": 850.16,
+        "y": 444.87,
+        "shape": "<g data-id=\"221-E\" tabindex=\"0\" role=\"button\" aria-pressed=\"false\" aria-label=\"221-E 共创社区，25，50\" data-a=\"25\" data-b=\"50\"><title>221-E · 共创社区　25 / 50</title><rect x=\"0\" y=\"127\" width=\"290.72\" height=\"121\" rx=\"4\" fill=\"transparent\" class=\"hit target\"></rect><path d=\"M290.72,187.5C438.86,187.5 429.86,125 587,125\" stroke=\"var(--alt)\" fill=\"none\" stroke-width=\"21\" opacity=\".43\"></path>\n   <path d=\"M290.72,187.5C438.86,187.5 429.86,125 587,125\" stroke=\"var(--alt)\" fill=\"none\" stroke-width=\"1.5\" stroke-dasharray=\"3 6\"></path><rect x=\"2\" y=\"192.5\" width=\"268.72\" height=\"5\" rx=\"4\" fill=\"var(--line)\" cl"
+      }
+    ],
+    "rows": [
+      {
+        "id": "221-D",
+        "active": false,
+        "text": "221-D伙伴周刊 · 合作站",
+        "a": 30,
+        "b": 50,
+        "metric": "60%"
+      },
+      {
+        "id": "221-E",
+        "active": false,
+        "text": "221-E共创社区 · 合作站",
+        "a": 25,
+        "b": 50,
+        "metric": "50%"
+      }
+    ]
+  },
+  {
+    "name": "empty",
+    "width": 1280,
+    "height": 900,
+    "scroll": 1280,
+    "clashes": [],
+    "clipping": [],
+    "metric": "—",
+    "enabled": false,
+    "unit": "",
+    "empty": true,
+    "current": "合作站 · 已筛选",
+    "group": "合作站",
+    "selected": "",
+    "detail": "暂无明细请选择其他筛选条件。",
+    "points": [],
+    "rows": []
+  },
+  {
+    "name": "reset",
+    "width": 1280,
+    "height": 900,
+    "scroll": 1280,
+    "clashes": [],
+    "clipping": [],
+    "metric": "45",
+    "enabled": true,
+    "unit": "%",
+    "empty": false,
+    "current": "全部",
+    "group": "全部",
+    "selected": "",
+    "detail": "优质来源\n    引荐路径\n    221-B　行业精选80%\n    有效会话 40 次　·　到站会话 50 次",
+    "points": [
+      {
+        "id": "221-A",
+        "a": 24,
+        "b": 60,
+        "selected": false,
+        "x": 850.16,
+        "y": 283.59,
+        "shape": "<g data-id=\"221-A\" tabindex=\"0\" role=\"button\" aria-pressed=\"false\" aria-label=\"221-A 工具目录，24，60\" data-a=\"24\" data-b=\"60\"><title>221-A · 工具目录　24 / 60</title><rect x=\"0\" y=\"2\" width=\"290.72\" height=\"45.4\" rx=\"4\" fill=\"transparent\" class=\"hit target\"></rect><path d=\"M290.72,24.7C438.86,24.7 429.86,123.5 587,123.5\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"8.4\" opacity=\".43\"></path>\n   <path d=\"M290.72,24.7C438.86,24.7 429.86,123.5 587,123.5\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"1.5\" stroke-dasharray=\"3 6\"></path><rect x=\"2\" y=\"29.7\" width=\"268.72\" height=\"5\" rx=\"4\" fill=\"var(--"
+      },
+      {
+        "id": "221-B",
+        "a": 40,
+        "b": 50,
+        "selected": false,
+        "x": 850.16,
+        "y": 332.98,
+        "shape": "<g data-id=\"221-B\" tabindex=\"0\" role=\"button\" aria-pressed=\"false\" aria-label=\"221-B 行业精选，40，50\" data-a=\"40\" data-b=\"50\"><title>221-B · 行业精选　40 / 50</title><rect x=\"0\" y=\"51.39999999999999\" width=\"290.72\" height=\"45.4\" rx=\"4\" fill=\"transparent\" class=\"hit target\"></rect><path d=\"M290.72,74.1C438.86,74.1 429.86,123.5 587,123.5\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"7\" opacity=\".43\"></path>\n   <path d=\"M290.72,74.1C438.86,74.1 429.86,123.5 587,123.5\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"1.5\" stroke-dasharray=\"3 6\"></path><rect x=\"2\" y=\"79.1\" width=\"268.72\" height=\"5\" rx=\"4"
+      },
+      {
+        "id": "221-C",
+        "a": 16,
+        "b": 90,
+        "selected": false,
+        "x": 850.16,
+        "y": 382.38,
+        "shape": "<g data-id=\"221-C\" tabindex=\"0\" role=\"button\" aria-pressed=\"false\" aria-label=\"221-C 产品索引，16，90\" data-a=\"16\" data-b=\"90\"><title>221-C · 产品索引　16 / 90</title><rect x=\"0\" y=\"100.8\" width=\"290.72\" height=\"45.4\" rx=\"4\" fill=\"transparent\" class=\"hit target\"></rect><path d=\"M290.72,123.5C438.86,123.5 429.86,123.5 587,123.5\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"12.6\" opacity=\".43\"></path>\n   <path d=\"M290.72,123.5C438.86,123.5 429.86,123.5 587,123.5\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"1.5\" stroke-dasharray=\"3 6\"></path><rect x=\"2\" y=\"128.5\" width=\"268.72\" height=\"5\" rx=\"4\" fi"
+      },
+      {
+        "id": "221-D",
+        "a": 30,
+        "b": 50,
+        "selected": false,
+        "x": 850.16,
+        "y": 431.77,
+        "shape": "<g data-id=\"221-D\" tabindex=\"0\" role=\"button\" aria-pressed=\"false\" aria-label=\"221-D 伙伴周刊，30，50\" data-a=\"30\" data-b=\"50\"><title>221-D · 伙伴周刊　30 / 50</title><rect x=\"0\" y=\"150.20000000000002\" width=\"290.72\" height=\"45.4\" rx=\"4\" fill=\"transparent\" class=\"hit target\"></rect><path d=\"M290.72,172.9C438.86,172.9 429.86,123.5 587,123.5\" stroke=\"var(--alt)\" fill=\"none\" stroke-width=\"7\" opacity=\".43\"></path>\n   <path d=\"M290.72,172.9C438.86,172.9 429.86,123.5 587,123.5\" stroke=\"var(--alt)\" fill=\"none\" stroke-width=\"1.5\" stroke-dasharray=\"3 6\"></path><rect x=\"2\" y=\"177.9\" width=\"268.72\" height=\"5\" rx=\"4"
+      },
+      {
+        "id": "221-E",
+        "a": 25,
+        "b": 50,
+        "selected": false,
+        "x": 850.16,
+        "y": 481.16,
+        "shape": "<g data-id=\"221-E\" tabindex=\"0\" role=\"button\" aria-pressed=\"false\" aria-label=\"221-E 共创社区，25，50\" data-a=\"25\" data-b=\"50\"><title>221-E · 共创社区　25 / 50</title><rect x=\"0\" y=\"199.6\" width=\"290.72\" height=\"45.4\" rx=\"4\" fill=\"transparent\" class=\"hit target\"></rect><path d=\"M290.72,222.29999999999998C438.86,222.29999999999998 429.86,123.5 587,123.5\" stroke=\"var(--alt)\" fill=\"none\" stroke-width=\"7\" opacity=\".43\"></path>\n   <path d=\"M290.72,222.29999999999998C438.86,222.29999999999998 429.86,123.5 587,123.5\" stroke=\"var(--alt)\" fill=\"none\" stroke-width=\"1.5\" stroke-dasharray=\"3 6\"></path><rect x=\"2\" y="
+      }
+    ],
+    "rows": [
+      {
+        "id": "221-A",
+        "active": false,
+        "text": "221-A工具目录 · 目录站",
+        "a": 24,
+        "b": 60,
+        "metric": "40%"
+      },
+      {
+        "id": "221-B",
+        "active": false,
+        "text": "221-B行业精选 · 目录站",
+        "a": 40,
+        "b": 50,
+        "metric": "80%"
+      },
+      {
+        "id": "221-C",
+        "active": false,
+        "text": "221-C产品索引 · 目录站",
+        "a": 16,
+        "b": 90,
+        "metric": "17.78%"
+      },
+      {
+        "id": "221-D",
+        "active": false,
+        "text": "221-D伙伴周刊 · 合作站",
+        "a": 30,
+        "b": 50,
+        "metric": "60%"
+      },
+      {
+        "id": "221-E",
+        "active": false,
+        "text": "221-E共创社区 · 合作站",
+        "a": 25,
+        "b": 50,
+        "metric": "50%"
+      }
+    ]
+  },
+  {
+    "name": "special",
+    "width": 1280,
+    "height": 900,
+    "scroll": 1280,
+    "clashes": [],
+    "clipping": [],
+    "metric": "63.33",
+    "enabled": true,
+    "unit": "%",
+    "empty": false,
+    "current": "全部 · 已筛选",
+    "group": "全部",
+    "selected": "",
+    "detail": "优质来源\n    引荐路径\n    221-B　行业精选80%\n    有效会话 40 次　·　到站会话 50 次",
+    "points": [
+      {
+        "id": "221-B",
+        "a": 40,
+        "b": 50,
+        "selected": false,
+        "x": 850.16,
+        "y": 299.06,
+        "shape": "<g data-id=\"221-B\" tabindex=\"0\" role=\"button\" aria-pressed=\"false\" aria-label=\"221-B 行业精选，40，50\" data-a=\"40\" data-b=\"50\"><title>221-B · 行业精选　40 / 50</title><rect x=\"0\" y=\"2\" width=\"290.72\" height=\"79.33333333333333\" rx=\"4\" fill=\"transparent\" class=\"hit target\"></rect><path d=\"M290.72,41.666666666666664C438.86,41.666666666666664 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"14\" opacity=\".43\"></path>\n   <path d=\"M290.72,41.666666666666664C438.86,41.666666666666664 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"1.5\" stroke-dasharray=\"3 6\"></path><rect "
+      },
+      {
+        "id": "221-D",
+        "a": 30,
+        "b": 50,
+        "selected": false,
+        "x": 850.16,
+        "y": 382.38,
+        "shape": "<g data-id=\"221-D\" tabindex=\"0\" role=\"button\" aria-pressed=\"false\" aria-label=\"221-D 伙伴周刊，30，50\" data-a=\"30\" data-b=\"50\"><title>221-D · 伙伴周刊　30 / 50</title><rect x=\"0\" y=\"85.33333333333334\" width=\"290.72\" height=\"79.33333333333333\" rx=\"4\" fill=\"transparent\" class=\"hit target\"></rect><path d=\"M290.72,125C438.86,125 429.86,125 587,125\" stroke=\"var(--alt)\" fill=\"none\" stroke-width=\"14\" opacity=\".43\"></path>\n   <path d=\"M290.72,125C438.86,125 429.86,125 587,125\" stroke=\"var(--alt)\" fill=\"none\" stroke-width=\"1.5\" stroke-dasharray=\"3 6\"></path><rect x=\"2\" y=\"130\" width=\"268.72\" height=\"5\" rx=\"4\" fil"
+      },
+      {
+        "id": "221-E",
+        "a": 25,
+        "b": 50,
+        "selected": false,
+        "x": 850.16,
+        "y": 465.7,
+        "shape": "<g data-id=\"221-E\" tabindex=\"0\" role=\"button\" aria-pressed=\"false\" aria-label=\"221-E 共创社区，25，50\" data-a=\"25\" data-b=\"50\"><title>221-E · 共创社区　25 / 50</title><rect x=\"0\" y=\"168.66666666666666\" width=\"290.72\" height=\"79.33333333333333\" rx=\"4\" fill=\"transparent\" class=\"hit target\"></rect><path d=\"M290.72,208.33333333333331C438.86,208.33333333333331 429.86,125 587,125\" stroke=\"var(--alt)\" fill=\"none\" stroke-width=\"14\" opacity=\".43\"></path>\n   <path d=\"M290.72,208.33333333333331C438.86,208.33333333333331 429.86,125 587,125\" stroke=\"var(--alt)\" fill=\"none\" stroke-width=\"1.5\" stroke-dasharray=\"3 6\"></"
+      }
+    ],
+    "rows": [
+      {
+        "id": "221-B",
+        "active": false,
+        "text": "221-B行业精选 · 目录站",
+        "a": 40,
+        "b": 50,
+        "metric": "80%"
+      },
+      {
+        "id": "221-D",
+        "active": false,
+        "text": "221-D伙伴周刊 · 合作站",
+        "a": 30,
+        "b": 50,
+        "metric": "60%"
+      },
+      {
+        "id": "221-E",
+        "active": false,
+        "text": "221-E共创社区 · 合作站",
+        "a": 25,
+        "b": 50,
+        "metric": "50%"
+      }
+    ]
+  },
+  {
+    "name": "query",
+    "width": 1280,
+    "height": 900,
+    "scroll": 1280,
+    "clashes": [],
+    "clipping": [],
+    "metric": "80",
+    "enabled": true,
+    "unit": "%",
+    "empty": false,
+    "current": "全部 · 已筛选",
+    "group": "全部",
+    "selected": "",
+    "detail": "优质来源\n    引荐路径\n    221-B　行业精选80%\n    有效会话 40 次　·　到站会话 50 次",
+    "points": [
+      {
+        "id": "221-B",
+        "a": 40,
+        "b": 50,
+        "selected": false,
+        "x": 850.16,
+        "y": 382.38,
+        "shape": "<g data-id=\"221-B\" tabindex=\"0\" role=\"button\" aria-pressed=\"false\" aria-label=\"221-B 行业精选，40，50\" data-a=\"40\" data-b=\"50\"><title>221-B · 行业精选　40 / 50</title><rect x=\"0\" y=\"2\" width=\"290.72\" height=\"246\" rx=\"4\" fill=\"transparent\" class=\"hit target\"></rect><path d=\"M290.72,125C438.86,125 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"22\" opacity=\".43\"></path>\n   <path d=\"M290.72,125C438.86,125 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"1.5\" stroke-dasharray=\"3 6\"></path><rect x=\"2\" y=\"130\" width=\"268.72\" height=\"5\" rx=\"4\" fill=\"var(--line)\" class=\"\""
+      }
+    ],
+    "rows": [
+      {
+        "id": "221-B",
+        "active": false,
+        "text": "221-B行业精选 · 目录站",
+        "a": 40,
+        "b": 50,
+        "metric": "80%"
+      }
+    ]
+  },
+  {
+    "name": "row",
+    "width": 1280,
+    "height": 900,
+    "scroll": 1280,
+    "clashes": [],
+    "clipping": [],
+    "metric": "80",
+    "enabled": true,
+    "unit": "%",
+    "empty": false,
+    "current": "全部 · 已筛选",
+    "group": "全部",
+    "selected": "221-B",
+    "detail": "选中引荐页\n    取消选择\n    221-B　行业精选80%\n    有效会话 40 次　·　到站会话 50 次",
+    "points": [
+      {
+        "id": "221-B",
+        "a": 40,
+        "b": 50,
+        "selected": true,
+        "x": 850.16,
+        "y": 382.38,
+        "shape": "<g data-id=\"221-B\" tabindex=\"0\" role=\"button\" aria-pressed=\"true\" aria-label=\"221-B 行业精选，40，50\" data-a=\"40\" data-b=\"50\"><title>221-B · 行业精选　40 / 50</title><rect x=\"0\" y=\"2\" width=\"290.72\" height=\"246\" rx=\"4\" fill=\"transparent\" class=\"hit target\"></rect><path d=\"M290.72,125C438.86,125 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"22\" opacity=\".43\"></path>\n   <path d=\"M290.72,125C438.86,125 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"1.5\" stroke-dasharray=\"3 6\"></path><rect x=\"2\" y=\"130\" width=\"268.72\" height=\"5\" rx=\"4\" fill=\"var(--line)\" class=\"\">"
+      }
+    ],
+    "rows": [
+      {
+        "id": "221-B",
+        "active": true,
+        "text": "221-B行业精选 · 目录站",
+        "a": 40,
+        "b": 50,
+        "metric": "80%"
+      }
+    ]
+  },
+  {
+    "name": "changed",
+    "width": 1280,
+    "height": 900,
+    "scroll": 1280,
+    "clashes": [],
+    "clipping": [],
+    "metric": "40.5",
+    "enabled": true,
+    "unit": "%",
+    "empty": false,
+    "current": "目录站",
+    "group": "目录站",
+    "selected": "",
+    "detail": "优质来源\n    引荐路径\n    221-B　行业精选82%\n    有效会话 41 次　·　到站会话 50 次",
+    "points": [
+      {
+        "id": "221-A",
+        "a": 24,
+        "b": 60,
+        "selected": false,
+        "x": 850.16,
+        "y": 299.06,
+        "shape": "<g data-id=\"221-A\" tabindex=\"0\" role=\"button\" aria-pressed=\"false\" aria-label=\"221-A 工具目录，24，60\" data-a=\"24\" data-b=\"60\"><title>221-A · 工具目录　24 / 60</title><rect x=\"0\" y=\"2\" width=\"290.72\" height=\"79.33333333333333\" rx=\"4\" fill=\"transparent\" class=\"hit target\"></rect><path d=\"M290.72,41.666666666666664C438.86,41.666666666666664 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"12.6\" opacity=\".43\"></path>\n   <path d=\"M290.72,41.666666666666664C438.86,41.666666666666664 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"1.5\" stroke-dasharray=\"3 6\"></path><rec"
+      },
+      {
+        "id": "221-B",
+        "a": 41,
+        "b": 50,
+        "selected": false,
+        "x": 850.16,
+        "y": 382.38,
+        "shape": "<g data-id=\"221-B\" tabindex=\"0\" role=\"button\" aria-pressed=\"false\" aria-label=\"221-B 行业精选，41，50\" data-a=\"41\" data-b=\"50\"><title>221-B · 行业精选　41 / 50</title><rect x=\"0\" y=\"85.33333333333334\" width=\"290.72\" height=\"79.33333333333333\" rx=\"4\" fill=\"transparent\" class=\"hit target\"></rect><path d=\"M290.72,125C438.86,125 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"10.5\" opacity=\".43\"></path>\n   <path d=\"M290.72,125C438.86,125 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"1.5\" stroke-dasharray=\"3 6\"></path><rect x=\"2\" y=\"130\" width=\"268.72\" height=\"5\" rx"
+      },
+      {
+        "id": "221-C",
+        "a": 16,
+        "b": 90,
+        "selected": false,
+        "x": 850.16,
+        "y": 465.7,
+        "shape": "<g data-id=\"221-C\" tabindex=\"0\" role=\"button\" aria-pressed=\"false\" aria-label=\"221-C 产品索引，16，90\" data-a=\"16\" data-b=\"90\"><title>221-C · 产品索引　16 / 90</title><rect x=\"0\" y=\"168.66666666666666\" width=\"290.72\" height=\"79.33333333333333\" rx=\"4\" fill=\"transparent\" class=\"hit target\"></rect><path d=\"M290.72,208.33333333333331C438.86,208.33333333333331 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"18.9\" opacity=\".43\"></path>\n   <path d=\"M290.72,208.33333333333331C438.86,208.33333333333331 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"1.5\" stroke-dasharray="
+      }
+    ],
+    "rows": [
+      {
+        "id": "221-A",
+        "active": false,
+        "text": "221-A工具目录 · 目录站",
+        "a": 24,
+        "b": 60,
+        "metric": "40%"
+      },
+      {
+        "id": "221-B",
+        "active": false,
+        "text": "221-B行业精选 · 目录站",
+        "a": 41,
+        "b": 50,
+        "metric": "82%"
+      },
+      {
+        "id": "221-C",
+        "active": false,
+        "text": "221-C产品索引 · 目录站",
+        "a": 16,
+        "b": 90,
+        "metric": "17.78%"
+      }
+    ]
+  },
+  {
+    "name": "stable",
+    "width": 1280,
+    "height": 900,
+    "scroll": 1280,
+    "clashes": [],
+    "clipping": [],
+    "metric": "55",
+    "enabled": true,
+    "unit": "%",
+    "empty": false,
+    "current": "合作站",
+    "group": "合作站",
+    "selected": "",
+    "detail": "优质来源\n    引荐路径\n    221-D　伙伴周刊60%\n    有效会话 30 次　·　到站会话 50 次",
+    "points": [
+      {
+        "id": "221-D",
+        "a": 30,
+        "b": 50,
+        "selected": false,
+        "x": 850.16,
+        "y": 319.89,
+        "shape": "<g data-id=\"221-D\" tabindex=\"0\" role=\"button\" aria-pressed=\"false\" aria-label=\"221-D 伙伴周刊，30，50\" data-a=\"30\" data-b=\"50\"><title>221-D · 伙伴周刊　30 / 50</title><rect x=\"0\" y=\"2\" width=\"290.72\" height=\"121\" rx=\"4\" fill=\"transparent\" class=\"hit target\"></rect><path d=\"M290.72,62.5C438.86,62.5 429.86,125 587,125\" stroke=\"var(--alt)\" fill=\"none\" stroke-width=\"21\" opacity=\".43\"></path>\n   <path d=\"M290.72,62.5C438.86,62.5 429.86,125 587,125\" stroke=\"var(--alt)\" fill=\"none\" stroke-width=\"1.5\" stroke-dasharray=\"3 6\"></path><rect x=\"2\" y=\"67.5\" width=\"268.72\" height=\"5\" rx=\"4\" fill=\"var(--line)\" class=\"\">"
+      },
+      {
+        "id": "221-E",
+        "a": 25,
+        "b": 50,
+        "selected": false,
+        "x": 850.16,
+        "y": 444.87,
+        "shape": "<g data-id=\"221-E\" tabindex=\"0\" role=\"button\" aria-pressed=\"false\" aria-label=\"221-E 共创社区，25，50\" data-a=\"25\" data-b=\"50\"><title>221-E · 共创社区　25 / 50</title><rect x=\"0\" y=\"127\" width=\"290.72\" height=\"121\" rx=\"4\" fill=\"transparent\" class=\"hit target\"></rect><path d=\"M290.72,187.5C438.86,187.5 429.86,125 587,125\" stroke=\"var(--alt)\" fill=\"none\" stroke-width=\"21\" opacity=\".43\"></path>\n   <path d=\"M290.72,187.5C438.86,187.5 429.86,125 587,125\" stroke=\"var(--alt)\" fill=\"none\" stroke-width=\"1.5\" stroke-dasharray=\"3 6\"></path><rect x=\"2\" y=\"192.5\" width=\"268.72\" height=\"5\" rx=\"4\" fill=\"var(--line)\" cl"
+      }
+    ],
+    "rows": [
+      {
+        "id": "221-D",
+        "active": false,
+        "text": "221-D伙伴周刊 · 合作站",
+        "a": 30,
+        "b": 50,
+        "metric": "60%"
+      },
+      {
+        "id": "221-E",
+        "active": false,
+        "text": "221-E共创社区 · 合作站",
+        "a": 25,
+        "b": 50,
+        "metric": "50%"
+      }
+    ]
+  },
+  {
+    "name": "restored",
+    "width": 1280,
+    "height": 900,
+    "scroll": 1280,
+    "clashes": [],
+    "clipping": [],
+    "metric": "40",
+    "enabled": true,
+    "unit": "%",
+    "empty": false,
+    "current": "目录站",
+    "group": "目录站",
+    "selected": "",
+    "detail": "优质来源\n    引荐路径\n    221-B　行业精选80%\n    有效会话 40 次　·　到站会话 50 次",
+    "points": [
+      {
+        "id": "221-A",
+        "a": 24,
+        "b": 60,
+        "selected": false,
+        "x": 850.16,
+        "y": 299.06,
+        "shape": "<g data-id=\"221-A\" tabindex=\"0\" role=\"button\" aria-pressed=\"false\" aria-label=\"221-A 工具目录，24，60\" data-a=\"24\" data-b=\"60\"><title>221-A · 工具目录　24 / 60</title><rect x=\"0\" y=\"2\" width=\"290.72\" height=\"79.33333333333333\" rx=\"4\" fill=\"transparent\" class=\"hit target\"></rect><path d=\"M290.72,41.666666666666664C438.86,41.666666666666664 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"12.6\" opacity=\".43\"></path>\n   <path d=\"M290.72,41.666666666666664C438.86,41.666666666666664 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"1.5\" stroke-dasharray=\"3 6\"></path><rec"
+      },
+      {
+        "id": "221-B",
+        "a": 40,
+        "b": 50,
+        "selected": false,
+        "x": 850.16,
+        "y": 382.38,
+        "shape": "<g data-id=\"221-B\" tabindex=\"0\" role=\"button\" aria-pressed=\"false\" aria-label=\"221-B 行业精选，40，50\" data-a=\"40\" data-b=\"50\"><title>221-B · 行业精选　40 / 50</title><rect x=\"0\" y=\"85.33333333333334\" width=\"290.72\" height=\"79.33333333333333\" rx=\"4\" fill=\"transparent\" class=\"hit target\"></rect><path d=\"M290.72,125C438.86,125 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"10.5\" opacity=\".43\"></path>\n   <path d=\"M290.72,125C438.86,125 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"1.5\" stroke-dasharray=\"3 6\"></path><rect x=\"2\" y=\"130\" width=\"268.72\" height=\"5\" rx"
+      },
+      {
+        "id": "221-C",
+        "a": 16,
+        "b": 90,
+        "selected": false,
+        "x": 850.16,
+        "y": 465.7,
+        "shape": "<g data-id=\"221-C\" tabindex=\"0\" role=\"button\" aria-pressed=\"false\" aria-label=\"221-C 产品索引，16，90\" data-a=\"16\" data-b=\"90\"><title>221-C · 产品索引　16 / 90</title><rect x=\"0\" y=\"168.66666666666666\" width=\"290.72\" height=\"79.33333333333333\" rx=\"4\" fill=\"transparent\" class=\"hit target\"></rect><path d=\"M290.72,208.33333333333331C438.86,208.33333333333331 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"18.9\" opacity=\".43\"></path>\n   <path d=\"M290.72,208.33333333333331C438.86,208.33333333333331 429.86,125 587,125\" stroke=\"var(--accent)\" fill=\"none\" stroke-width=\"1.5\" stroke-dasharray="
+      }
+    ],
+    "rows": [
+      {
+        "id": "221-A",
+        "active": false,
+        "text": "221-A工具目录 · 目录站",
+        "a": 24,
+        "b": 60,
+        "metric": "40%"
+      },
+      {
+        "id": "221-B",
+        "active": false,
+        "text": "221-B行业精选 · 目录站",
+        "a": 40,
+        "b": 50,
+        "metric": "80%"
+      },
+      {
+        "id": "221-C",
+        "active": false,
+        "text": "221-C产品索引 · 目录站",
+        "a": 16,
+        "b": 90,
+        "metric": "17.78%"
+      }
+    ]
+  }
+]

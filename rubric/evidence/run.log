@@ -1,0 +1,101 @@
+本机空目录复制。使用本机 npm 缓存，未联网。仅 ego lite 进行了网页测试，以下流程不启动浏览器。
+$ node -v
+v22.22.3
+exit 0
+$ npm --version
+10.9.8
+exit 0
+$ npm ci
+added 2 packages in 187ms
+exit 0
+$ npm run build
+> inlet-observatory@1.0.0 build
+> node reference/build.mjs
+
+dist/index.html · 已校验 5 条记录
+exit 0
+$ node --test rubric/rules.test.mjs
+TAP version 13
+# Subtest: 三组汇总及原始精度
+ok 1 - 三组汇总及原始精度
+  ---
+  duration_ms: 0.725042
+  type: 'test'
+  ...
+# Subtest: 改值重建与恢复
+ok 2 - 改值重建与恢复
+  ---
+  duration_ms: 1.392333
+  type: 'test'
+  ...
+# Subtest: 漏行对照
+ok 3 - 漏行对照
+  ---
+  duration_ms: 0.052
+  type: 'test'
+  ...
+# Subtest: 空集
+ok 4 - 空集
+  ---
+  duration_ms: 0.043
+  type: 'test'
+  ...
+# Subtest: 重排保持汇总
+ok 5 - 重排保持汇总
+  ---
+  duration_ms: 0.086209
+  type: 'test'
+  ...
+# Subtest: 重复键
+ok 6 - 重复键
+  ---
+  duration_ms: 0.176333
+  type: 'test'
+  ...
+# Subtest: 字段类型与范围
+ok 7 - 字段类型与范围
+  ---
+  duration_ms: 0.131292
+  type: 'test'
+  ...
+# Subtest: 不受支持的组
+ok 8 - 不受支持的组
+  ---
+  duration_ms: 0.046083
+  type: 'test'
+  ...
+# Subtest: 边界规则
+ok 9 - 边界规则
+  ---
+  duration_ms: 0.240792
+  type: 'test'
+  ...
+# Subtest: 禁止无记录的输入或额外列
+ok 10 - 禁止无记录的输入或额外列
+  ---
+  duration_ms: 0.245959
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 41.2855
+exit 0
+$ node rubric/audit.mjs
+通过 24 步，核对 24 张截图与 12 份真实下载 CSV。手算值 45 / 40 / 55 / 40.5 / 58.18
+exit 0
+$ node --check rubric/replay.mjs
+
+exit 0
+锁定的 Playwright 与 playwright-core 许可及上游声明逐文件一致。发布页面重建结果逐字节相同。
+反例 重复
+Error: 输入第 6 行 编号 221-A 与第 1 行重复　{"id":"221-A","group":"目录站","a":24,"b":60}
+exit 1
+反例 类型
+Error: 输入第 2 行 需要 0 至 99999 的整数　{"id":"221-B","group":"目录站","a":"bad","b":50}
+exit 1

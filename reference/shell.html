@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>外链入口质量 · 涟漪</title><link rel="icon" href="data:,">
+<style>/*STYLE*/</style></head>
+<body>
+<header><div class="bar shell">
+ <div class="identity"><svg aria-hidden="true" viewBox="0 0 36 36"><circle cx="19" cy="18" r="15"/><circle cx="23" cy="15" r="10" fill="white"/><circle cx="21" cy="16" r="6" fill="var(--alt)"/></svg>涟漪</div>
+ <div class="context">来源分析</div>
+ <span class="status"><i></i>离线样本</span>
+ <button id="export" class="primary"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>导出 CSV</button>
+</div></header>
+<main class="shell">
+ <div class="intro"><h1>外链入口质量</h1><span class="subhead">来源质量拆解</span></div>
+ <section class="controls" aria-label="数据筛选">
+  <div id="groups" role="group" aria-label="分组"></div>
+  <button id="mode" aria-pressed="false">有效率 ≥ 50%</button>
+  <label class="finder"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 5 5"/></svg>
+  <input id="search" type="search" placeholder="搜索引荐页或编号" aria-label="搜索引荐页或编号" autocomplete="off" maxlength="64"></label>
+  <button id="reset"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4v6h6 M4 10a8.3 8.3 0 1 1 .5 6"/></svg>重置</button>
+ </section>
+ <div id="layout">
+  <section class="panel graph"><div class="panel-top"><h2>入口流向图</h2><span class="key">有效占比　/　到站次数</span></div>
+   <div id="chart"></div>
+   <div class="tip">选择来源分支，核对有效和未继续交互的会话数。</div>
+  </section>
+  <aside class="facts" aria-label="指标汇总">
+   <section class="panel main-card"><div class="panel-top"><h2>有效会话率</h2><span id="current"></span></div>
+    <div class="hero" aria-live="polite"><span id="metric">—</span><span id="unit">%</span></div>
+    <p class="formula">累计有效会话 ÷ 累计到站会话 × 100</p>
+    <div id="more"></div>
+   </section>
+   <section class="panel detail" id="detail" aria-live="polite" data-key=""></section>
+  </aside>
+  <section class="panel records">
+   <div class="panel-top"><h2>引荐页明细<small id="count"></small></h2><span class="key">有效率按单条计算</span></div>
+   <table aria-label="引荐页明细"><thead><tr><th>引荐页 / 组别</th><th>有效会话<em>次</em></th><th>到站会话<em>次</em></th><th>有效率</th></tr></thead>
+    <tbody id="list"></tbody></table>
+   <p id="empty" hidden>没有匹配的引荐页，试试重置筛选。</p>
+  </section>
+ </div>
+ <footer><span>涟漪　/　来源分析</span><span id="message" role="status">数据保留原始精度，显示至多两位小数</span></footer>
+</main>
+<script>'use strict';
+const rows=/*ROWS*/;
+const cfg=/*CFG*/;
+/*LOGIC*/
+/*CHART*/
+/*UI*/
+</script>
+</body></html>

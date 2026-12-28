@@ -1,0 +1,302 @@
+[
+  {
+    "step": "1280-all",
+    "expected": "45",
+    "actual": "45",
+    "ids": [
+      "221-A",
+      "221-B",
+      "221-C",
+      "221-D",
+      "221-E"
+    ],
+    "selected": "",
+    "exported": 5,
+    "pass": true
+  },
+  {
+    "step": "1280-first",
+    "expected": "40",
+    "actual": "40",
+    "ids": [
+      "221-A",
+      "221-B",
+      "221-C"
+    ],
+    "selected": "",
+    "exported": 3,
+    "pass": true
+  },
+  {
+    "step": "1280-pick",
+    "expected": "40",
+    "actual": "40",
+    "ids": [
+      "221-A",
+      "221-B",
+      "221-C"
+    ],
+    "selected": "221-B",
+    "exported": null,
+    "pass": true
+  },
+  {
+    "step": "1280-other",
+    "expected": "55",
+    "actual": "55",
+    "ids": [
+      "221-D",
+      "221-E"
+    ],
+    "selected": "",
+    "exported": 2,
+    "pass": true
+  },
+  {
+    "step": "1280-empty",
+    "expected": "—",
+    "actual": "—",
+    "ids": [],
+    "selected": "",
+    "exported": null,
+    "pass": true
+  },
+  {
+    "step": "1280-reset",
+    "expected": "45",
+    "actual": "45",
+    "ids": [
+      "221-A",
+      "221-B",
+      "221-C",
+      "221-D",
+      "221-E"
+    ],
+    "selected": "",
+    "exported": null,
+    "pass": true
+  },
+  {
+    "step": "1280-special",
+    "expected": "63.33",
+    "actual": "63.33",
+    "ids": [
+      "221-B",
+      "221-D",
+      "221-E"
+    ],
+    "selected": "",
+    "exported": null,
+    "pass": true
+  },
+  {
+    "step": "1280-query",
+    "expected": "80",
+    "actual": "80",
+    "ids": [
+      "221-B"
+    ],
+    "selected": "",
+    "exported": null,
+    "pass": true
+  },
+  {
+    "step": "1280-row",
+    "expected": "80",
+    "actual": "80",
+    "ids": [
+      "221-B"
+    ],
+    "selected": "221-B",
+    "exported": null,
+    "pass": true
+  },
+  {
+    "step": "1280-changed",
+    "expected": "40.5",
+    "actual": "40.5",
+    "ids": [
+      "221-A",
+      "221-B",
+      "221-C"
+    ],
+    "selected": "",
+    "exported": 3,
+    "pass": true
+  },
+  {
+    "step": "1280-stable",
+    "expected": "55",
+    "actual": "55",
+    "ids": [
+      "221-D",
+      "221-E"
+    ],
+    "selected": "",
+    "exported": 2,
+    "pass": true
+  },
+  {
+    "step": "1280-restored",
+    "expected": "40",
+    "actual": "40",
+    "ids": [
+      "221-A",
+      "221-B",
+      "221-C"
+    ],
+    "selected": "",
+    "exported": 3,
+    "pass": true
+  },
+  {
+    "step": "390-all",
+    "expected": "45",
+    "actual": "45",
+    "ids": [
+      "221-A",
+      "221-B",
+      "221-C",
+      "221-D",
+      "221-E"
+    ],
+    "selected": "",
+    "exported": 5,
+    "pass": true
+  },
+  {
+    "step": "390-first",
+    "expected": "40",
+    "actual": "40",
+    "ids": [
+      "221-A",
+      "221-B",
+      "221-C"
+    ],
+    "selected": "",
+    "exported": 3,
+    "pass": true
+  },
+  {
+    "step": "390-pick",
+    "expected": "40",
+    "actual": "40",
+    "ids": [
+      "221-A",
+      "221-B",
+      "221-C"
+    ],
+    "selected": "221-B",
+    "exported": null,
+    "pass": true
+  },
+  {
+    "step": "390-other",
+    "expected": "55",
+    "actual": "55",
+    "ids": [
+      "221-D",
+      "221-E"
+    ],
+    "selected": "",
+    "exported": 2,
+    "pass": true
+  },
+  {
+    "step": "390-empty",
+    "expected": "—",
+    "actual": "—",
+    "ids": [],
+    "selected": "",
+    "exported": null,
+    "pass": true
+  },
+  {
+    "step": "390-reset",
+    "expected": "45",
+    "actual": "45",
+    "ids": [
+      "221-A",
+      "221-B",
+      "221-C",
+      "221-D",
+      "221-E"
+    ],
+    "selected": "",
+    "exported": null,
+    "pass": true
+  },
+  {
+    "step": "390-special",
+    "expected": "63.33",
+    "actual": "63.33",
+    "ids": [
+      "221-B",
+      "221-D",
+      "221-E"
+    ],
+    "selected": "",
+    "exported": null,
+    "pass": true
+  },
+  {
+    "step": "390-query",
+    "expected": "80",
+    "actual": "80",
+    "ids": [
+      "221-B"
+    ],
+    "selected": "",
+    "exported": null,
+    "pass": true
+  },
+  {
+    "step": "390-row",
+    "expected": "80",
+    "actual": "80",
+    "ids": [
+      "221-B"
+    ],
+    "selected": "221-B",
+    "exported": null,
+    "pass": true
+  },
+  {
+    "step": "390-changed",
+    "expected": "40.5",
+    "actual": "40.5",
+    "ids": [
+      "221-A",
+      "221-B",
+      "221-C"
+    ],
+    "selected": "",
+    "exported": 3,
+    "pass": true
+  },
+  {
+    "step": "390-stable",
+    "expected": "55",
+    "actual": "55",
+    "ids": [
+      "221-D",
+      "221-E"
+    ],
+    "selected": "",
+    "exported": 2,
+    "pass": true
+  },
+  {
+    "step": "390-restored",
+    "expected": "40",
+    "actual": "40",
+    "ids": [
+      "221-A",
+      "221-B",
+      "221-C"
+    ],
+    "selected": "",
+    "exported": 3,
+    "pass": true
+  }
+]

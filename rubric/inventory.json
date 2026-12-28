@@ -1,0 +1,682 @@
+[
+  {
+    "path": "ACCEPTANCE.md",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "按业务场景原创，AI 辅助制作",
+    "license": "LICENSE.md",
+    "sha256": "f1d0886bd8947273d862f661e6c54cb47be649c9339e935365f78fd58643308a"
+  },
+  {
+    "path": "LICENSE.md",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "按业务场景原创，AI 辅助制作",
+    "license": "LICENSE.md",
+    "sha256": "b2465d05acb0c07c51fdbd99b70f0867e5a9cdd9141a2d7fb93578860d51cc48"
+  },
+  {
+    "path": "README.md",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "按业务场景原创，AI 辅助制作",
+    "license": "LICENSE.md",
+    "sha256": "73e72637bc17f16e84554dad12b852ea49cf9697758d71cbde51f60cb4fa51bb"
+  },
+  {
+    "path": "SOURCES.md",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "按业务场景原创，AI 辅助制作",
+    "license": "LICENSE.md",
+    "sha256": "18f659064b69a7c2a0350eaba0d13d75606f540a4f217743143c82ad42975562"
+  },
+  {
+    "path": "brief/README.md",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "按业务场景原创，AI 辅助制作",
+    "license": "LICENSE.md",
+    "sha256": "632da1cbc697842e0604ae1e3f0240ac222acd6fec0f63dabe45bcab9f487c84"
+  },
+  {
+    "path": "dist/index.html",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "node reference/build.mjs 将原创脚本与输入内联",
+    "license": "LICENSE.md",
+    "sha256": "6fa336fe247d033980f39dbead0ae8e856aead954daca5b76a5dd6ca16d99f85"
+  },
+  {
+    "path": "inputs/README.md",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "按业务场景原创，AI 辅助制作",
+    "license": "LICENSE.md",
+    "sha256": "3416812b74b34298dd2d40115febe1e362045e3c4da4b2b74e41e27b231a2367"
+  },
+  {
+    "path": "inputs/desktop.svg",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "按两轮需求绘制矢量布局结构",
+    "license": "LICENSE.md",
+    "sha256": "277ed7e1f9b10f9d78d7add4668a2af7de433a7ba3c5c73df4a3675c2e6c07dd"
+  },
+  {
+    "path": "inputs/generate.mjs",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "按业务场景原创，AI 辅助制作",
+    "license": "LICENSE.md",
+    "sha256": "16bc8e15968ea35cf3dd9d2d2ffe114da304f665265d9c87c0971815da526d4a"
+  },
+  {
+    "path": "inputs/phone.svg",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "按两轮需求绘制矢量布局结构",
+    "license": "LICENSE.md",
+    "sha256": "677edd51b2ee1d06b1b035309f40ef73051a249c48b3069b91c8bf11a97463ed"
+  },
+  {
+    "path": "inputs/rows.json",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "node inputs/generate.mjs 自制模拟样本",
+    "license": "LICENSE.md",
+    "sha256": "c93cf2f79f576639c7e19def5e289555762b24c475883366d0b463f7f45e79df"
+  },
+  {
+    "path": "licenses/playwright/LICENSE",
+    "author": "Microsoft 与对应上游作者",
+    "version": "1.66.0",
+    "source": "https://registry.npmjs.org/playwright/-/playwright-1.66.0.tgz",
+    "license": "Apache-2.0 及分发包上游声明，见 licenses/playwright",
+    "sha256": "45873d00a0dd243596deb4aa23b2493b3d1f0671921bf2538ea431d7380220eb"
+  },
+  {
+    "path": "licenses/playwright/NOTICE",
+    "author": "Microsoft 与对应上游作者",
+    "version": "1.66.0",
+    "source": "https://registry.npmjs.org/playwright/-/playwright-1.66.0.tgz",
+    "license": "Apache-2.0 及分发包上游声明，见 licenses/playwright",
+    "sha256": "6d602191187b35b9b01d2cffa01c8469c2c8d9de8a96f1bf868e0f264f51c81d"
+  },
+  {
+    "path": "licenses/playwright/ThirdPartyNotices.txt",
+    "author": "Microsoft 与对应上游作者",
+    "version": "1.66.0",
+    "source": "https://registry.npmjs.org/playwright/-/playwright-1.66.0.tgz",
+    "license": "Apache-2.0 及分发包上游声明，见 licenses/playwright",
+    "sha256": "b17ac0bd6f4b8207e440639cc8e0ba1bf1d9eaf9b12236764ab93b346c7abd8e"
+  },
+  {
+    "path": "licenses/playwright/lib/matchers/expect.js.LICENSE",
+    "author": "Microsoft 与对应上游作者",
+    "version": "1.66.0",
+    "source": "https://registry.npmjs.org/playwright/-/playwright-1.66.0.tgz",
+    "license": "Apache-2.0 及分发包上游声明，见 licenses/playwright",
+    "sha256": "1430642774a958cc1734cf56f0b05d3d4c03a17205e83b0f14bf172a1d9767ad"
+  },
+  {
+    "path": "licenses/playwright/lib/transform/babelBundle.js.LICENSE",
+    "author": "Microsoft 与对应上游作者",
+    "version": "1.66.0",
+    "source": "https://registry.npmjs.org/playwright/-/playwright-1.66.0.tgz",
+    "license": "Apache-2.0 及分发包上游声明，见 licenses/playwright",
+    "sha256": "2018f402988d0cff56531005b77bce7c2816a34d0c157ecb510043abd41b1ad3"
+  },
+  {
+    "path": "licenses/playwright/lib/transform/esmLoader.js.LICENSE",
+    "author": "Microsoft 与对应上游作者",
+    "version": "1.66.0",
+    "source": "https://registry.npmjs.org/playwright/-/playwright-1.66.0.tgz",
+    "license": "Apache-2.0 及分发包上游声明，见 licenses/playwright",
+    "sha256": "474a8373ea4d980c07874bffb7c47b057eb2aa4fe5917cf67e3d3035e7322c38"
+  },
+  {
+    "path": "licenses/playwright-core/LICENSE",
+    "author": "Microsoft 与对应上游作者",
+    "version": "1.66.0",
+    "source": "https://registry.npmjs.org/playwright-core/-/playwright-core-1.66.0.tgz",
+    "license": "Apache-2.0 及分发包上游声明，见 licenses/playwright-core",
+    "sha256": "45873d00a0dd243596deb4aa23b2493b3d1f0671921bf2538ea431d7380220eb"
+  },
+  {
+    "path": "licenses/playwright-core/NOTICE",
+    "author": "Microsoft 与对应上游作者",
+    "version": "1.66.0",
+    "source": "https://registry.npmjs.org/playwright-core/-/playwright-core-1.66.0.tgz",
+    "license": "Apache-2.0 及分发包上游声明，见 licenses/playwright-core",
+    "sha256": "6d602191187b35b9b01d2cffa01c8469c2c8d9de8a96f1bf868e0f264f51c81d"
+  },
+  {
+    "path": "licenses/playwright-core/ThirdPartyNotices.txt",
+    "author": "Microsoft 与对应上游作者",
+    "version": "1.66.0",
+    "source": "https://registry.npmjs.org/playwright-core/-/playwright-core-1.66.0.tgz",
+    "license": "Apache-2.0 及分发包上游声明，见 licenses/playwright-core",
+    "sha256": "a549d329bad8806fe279f0ecae0fc0270dec7e7c2dc8ec10f90e394f7c32b144"
+  },
+  {
+    "path": "licenses/playwright-core/lib/serverRegistry.js.LICENSE",
+    "author": "Microsoft 与对应上游作者",
+    "version": "1.66.0",
+    "source": "https://registry.npmjs.org/playwright-core/-/playwright-core-1.66.0.tgz",
+    "license": "Apache-2.0 及分发包上游声明，见 licenses/playwright-core",
+    "sha256": "3098a6efcbc11752cbdf6075fa65480f5470f78c8d981fab9c0796dc9a41cefe"
+  },
+  {
+    "path": "licenses/playwright-core/lib/utilsBundle.js.LICENSE",
+    "author": "Microsoft 与对应上游作者",
+    "version": "1.66.0",
+    "source": "https://registry.npmjs.org/playwright-core/-/playwright-core-1.66.0.tgz",
+    "license": "Apache-2.0 及分发包上游声明，见 licenses/playwright-core",
+    "sha256": "028005f9a80aa21866d959a6feca478bdf4d3563e773641196dcfc84917aef4f"
+  },
+  {
+    "path": "licenses/playwright-core/lib/webp_codec.LICENSE",
+    "author": "Microsoft 与对应上游作者",
+    "version": "1.66.0",
+    "source": "https://registry.npmjs.org/playwright-core/-/playwright-core-1.66.0.tgz",
+    "license": "Apache-2.0 及分发包上游声明，见 licenses/playwright-core",
+    "sha256": "995c7ee35aceb7666829b7a501ca89c0864e12b493c1174b155774ab1e03d831"
+  },
+  {
+    "path": "package-lock.json",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "按 npm 官方注册表和项目版本锁定依赖，链接见 SOURCES.md",
+    "license": "LICENSE.md",
+    "sha256": "73d92f3944b6a648501728768e798868061c113980479d4779ec8800bb49e49d"
+  },
+  {
+    "path": "package.json",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "按业务场景原创，AI 辅助制作",
+    "license": "LICENSE.md",
+    "sha256": "beb79d8fcbab5ff8db2ce50f0ade01f4f552328d27e9116c006e2215bed335a1"
+  },
+  {
+    "path": "reference/README.md",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "按业务场景原创，AI 辅助制作",
+    "license": "LICENSE.md",
+    "sha256": "9f0c2188f6d195b5c63aeb9f63ce785eaca5cb2245ea05167070e4af954e8633"
+  },
+  {
+    "path": "reference/build.mjs",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "按业务场景原创，AI 辅助制作",
+    "license": "LICENSE.md",
+    "sha256": "f9a275ef9e71d0a3c5e2db95367567c472c8b4301bdc84079bbe97d320e1cd9d"
+  },
+  {
+    "path": "reference/chart.js",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "按业务场景原创，AI 辅助制作",
+    "license": "LICENSE.md",
+    "sha256": "09f5549e25abdc2eaa1ca28ef39380266538c1368f104718075cf9ce308dcf9b"
+  },
+  {
+    "path": "reference/design.json",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "按业务场景原创，AI 辅助制作",
+    "license": "LICENSE.md",
+    "sha256": "9bd0606c4f504b558285d32614fbcbf125ae097f06ab5e7baaa349ad73bc414f"
+  },
+  {
+    "path": "reference/interactions.js",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "按业务场景原创，AI 辅助制作",
+    "license": "LICENSE.md",
+    "sha256": "3336e6db28bf57e2161ec4276885975eafecdb6f02d664b8b7021b7f998acc8e"
+  },
+  {
+    "path": "reference/rules.mjs",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "按业务场景原创，AI 辅助制作",
+    "license": "LICENSE.md",
+    "sha256": "075581088b4a0f4a01f4802f5d8c352f8398c972e3d3a08ab34f05c4ce10dfe2"
+  },
+  {
+    "path": "reference/serve.mjs",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "按业务场景原创，AI 辅助制作",
+    "license": "LICENSE.md",
+    "sha256": "5a208bc072924c0bae070c5335bf5dd2fa9bda7550f9e8390ab66409d088695c"
+  },
+  {
+    "path": "reference/shell.html",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "按业务场景原创，AI 辅助制作",
+    "license": "LICENSE.md",
+    "sha256": "3519f8af41ae771817ace1ede6a8ea1551dd940512fe0fdb830f5e74b51d8c97"
+  },
+  {
+    "path": "reference/styles.css",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "按业务场景原创，AI 辅助制作",
+    "license": "LICENSE.md",
+    "sha256": "ec77361e89e60ca293f623898fa0b226e17529a078e42df2f2bd4a094be72d9d"
+  },
+  {
+    "path": "rubric/README.md",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "按业务场景原创，AI 辅助制作",
+    "license": "LICENSE.md",
+    "sha256": "fdade3dfd0bc5d0569b06b3a605e9b718f48e98eedcf4119c050df87a2dc8a9b"
+  },
+  {
+    "path": "rubric/audit.mjs",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "按业务场景原创，AI 辅助制作",
+    "license": "LICENSE.md",
+    "sha256": "3a9e670bbb6b49ced5fa326e2d7b87bfbc8ea7776a6cd04a7915c757b7392a00"
+  },
+  {
+    "path": "rubric/evidence/1280-all.csv",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "c7d2571d0f8448d83cbea6e5ac05d34c6fcdcabad0b0e01dc88b123ed4141ce7"
+  },
+  {
+    "path": "rubric/evidence/1280-all.png",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "97f9a94b6385752bfcfaa68b7c10e81818da8656f63e3339e4d624501903d1ca"
+  },
+  {
+    "path": "rubric/evidence/1280-changed.csv",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "3ee02db7f5a6eb1023847ba3f28f3142855b8833a8c893f69cdcecbc682b2009"
+  },
+  {
+    "path": "rubric/evidence/1280-changed.png",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "a210aecd52f56c2e259f19dc891e9ed73f569defe4b1c12f67f066b419010348"
+  },
+  {
+    "path": "rubric/evidence/1280-empty.png",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "a59d2fff48de20edb06fccf7f46564754cfe8cc5f514582bebbd185ded98b5ac"
+  },
+  {
+    "path": "rubric/evidence/1280-first.csv",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "95563555a4543fca75cef69c7683a51d2020dfee2a121a59fc41744ed0e55dfb"
+  },
+  {
+    "path": "rubric/evidence/1280-first.png",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "eed43a1ee7cc77fd9f55d6d58bb4b92acd3d9b2ce44565e6d21d23aeff38c092"
+  },
+  {
+    "path": "rubric/evidence/1280-other.csv",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "903c250e5822d0141f4eabcbf5fa59c1df2e931ae8411ae145c8c04c7d8142fe"
+  },
+  {
+    "path": "rubric/evidence/1280-other.png",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "f657861d4ecce43d405661dd997e6bffdb042882edaf1701a5e0316434621bb0"
+  },
+  {
+    "path": "rubric/evidence/1280-pick.png",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "a5c8926cfbd8da1fbd403b49e16a04719d0e13708296da7d0185fa70fd0caeec"
+  },
+  {
+    "path": "rubric/evidence/1280-query.png",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "2d51c078fb1145981bdeba5fcd0dac968789419c8f868f700b78d9a8dfade754"
+  },
+  {
+    "path": "rubric/evidence/1280-reset.png",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "97f9a94b6385752bfcfaa68b7c10e81818da8656f63e3339e4d624501903d1ca"
+  },
+  {
+    "path": "rubric/evidence/1280-restored.csv",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "95563555a4543fca75cef69c7683a51d2020dfee2a121a59fc41744ed0e55dfb"
+  },
+  {
+    "path": "rubric/evidence/1280-restored.png",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "eed43a1ee7cc77fd9f55d6d58bb4b92acd3d9b2ce44565e6d21d23aeff38c092"
+  },
+  {
+    "path": "rubric/evidence/1280-row.png",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "c47b11f87d80a99c17a98613919d47771b65edb57905b443450efd95fac662d6"
+  },
+  {
+    "path": "rubric/evidence/1280-special.png",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "817cba169d6efdd4f6ad130f20b48ca04b0518af108a2d81f2f6c1aba0ec5bd1"
+  },
+  {
+    "path": "rubric/evidence/1280-stable.csv",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "903c250e5822d0141f4eabcbf5fa59c1df2e931ae8411ae145c8c04c7d8142fe"
+  },
+  {
+    "path": "rubric/evidence/1280-stable.png",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "f657861d4ecce43d405661dd997e6bffdb042882edaf1701a5e0316434621bb0"
+  },
+  {
+    "path": "rubric/evidence/1280.json",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 双尺寸实测与 Node.js 记录复核",
+    "license": "LICENSE.md",
+    "sha256": "71bd199a67066923df76168cefccaf79dbf3f7993630f85cbdad1507fd856d5a"
+  },
+  {
+    "path": "rubric/evidence/390-all.csv",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "c7d2571d0f8448d83cbea6e5ac05d34c6fcdcabad0b0e01dc88b123ed4141ce7"
+  },
+  {
+    "path": "rubric/evidence/390-all.png",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "181f0339db6fe6aaf91339498af2d9f630e75e98b4f6028e86cdad783ee90ee1"
+  },
+  {
+    "path": "rubric/evidence/390-changed.csv",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "3ee02db7f5a6eb1023847ba3f28f3142855b8833a8c893f69cdcecbc682b2009"
+  },
+  {
+    "path": "rubric/evidence/390-changed.png",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "35dd0960ac4cb3aedbc9a6772c19bb44b975fb86857f25d379c56eaef860b0aa"
+  },
+  {
+    "path": "rubric/evidence/390-empty.png",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "1bd2e8628d0a353208bae44b4763923480a52c7799afb707cb3024c8e7323501"
+  },
+  {
+    "path": "rubric/evidence/390-first.csv",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "95563555a4543fca75cef69c7683a51d2020dfee2a121a59fc41744ed0e55dfb"
+  },
+  {
+    "path": "rubric/evidence/390-first.png",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "4d54ab93e4f37ba1d714295e0d4d913a6c2dd61be291825359864a00aea557fd"
+  },
+  {
+    "path": "rubric/evidence/390-other.csv",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "903c250e5822d0141f4eabcbf5fa59c1df2e931ae8411ae145c8c04c7d8142fe"
+  },
+  {
+    "path": "rubric/evidence/390-other.png",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "7868b617a23f655feb2fd4a66c9ef42ac7855cf6c101069c5e06f0031c86c338"
+  },
+  {
+    "path": "rubric/evidence/390-pick.png",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "3d2b439f4ca531667e2bbfee55bf7b9c6f146d7be20e32f171f0181cab37c710"
+  },
+  {
+    "path": "rubric/evidence/390-query.png",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "9d25aade572cef75a3e806d0fe8929267eecef81a7ba7d030880a1e30c4dbbd2"
+  },
+  {
+    "path": "rubric/evidence/390-reset.png",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "181f0339db6fe6aaf91339498af2d9f630e75e98b4f6028e86cdad783ee90ee1"
+  },
+  {
+    "path": "rubric/evidence/390-restored.csv",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "95563555a4543fca75cef69c7683a51d2020dfee2a121a59fc41744ed0e55dfb"
+  },
+  {
+    "path": "rubric/evidence/390-restored.png",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "f08f01c53d43e204e0ee459b500c9556faea74434c2d07a10ddedacb3cd4637f"
+  },
+  {
+    "path": "rubric/evidence/390-row.png",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "7cc7951d7115448e001710f3f1e6abc34fcaa8cd6e4b745368974c3645bd3f49"
+  },
+  {
+    "path": "rubric/evidence/390-special.png",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "0507b8df47e030c579951dc7d41685a1dbb5ff5ec104d2067507a4628039b996"
+  },
+  {
+    "path": "rubric/evidence/390-stable.csv",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "903c250e5822d0141f4eabcbf5fa59c1df2e931ae8411ae145c8c04c7d8142fe"
+  },
+  {
+    "path": "rubric/evidence/390-stable.png",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 在原创网页上实际下载或截图",
+    "license": "LICENSE.md",
+    "sha256": "c863ca50bba7d864ef60b21bc4a7e8f472f42564207d6eaeec97af95a5527aa6"
+  },
+  {
+    "path": "rubric/evidence/390.json",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 双尺寸实测与 Node.js 记录复核",
+    "license": "LICENSE.md",
+    "sha256": "4d6e82631d47200acd5a524fa2069e2bec6ac2f8b1adc79f1c5a850bf04ef25d"
+  },
+  {
+    "path": "rubric/evidence/fault.log",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 双尺寸实测与 Node.js 记录复核",
+    "license": "LICENSE.md",
+    "sha256": "402de6ff68891c2f073baf99bb6fd14311f52e6383cefee7f86b6bb6bba8e1a0"
+  },
+  {
+    "path": "rubric/evidence/inputs.json",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 双尺寸实测与 Node.js 记录复核",
+    "license": "LICENSE.md",
+    "sha256": "356c82b51e3b3db5fd19bf7daf62b9e40819b0960a6ce6dfe0a3455d1ddeadca"
+  },
+  {
+    "path": "rubric/evidence/run.log",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 双尺寸实测与 Node.js 记录复核",
+    "license": "LICENSE.md",
+    "sha256": "867a0ae74a8b346d4835ef879250848c3fd707a034a680811630411d53891fd3"
+  },
+  {
+    "path": "rubric/evidence/verdict.json",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "本机 ego lite 双尺寸实测与 Node.js 记录复核",
+    "license": "LICENSE.md",
+    "sha256": "95c11acb62942c8b0d4ab58246e6cb207d83b0ccd47caa71f28fe1c5c8fd498d"
+  },
+  {
+    "path": "rubric/expected.json",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "按业务场景原创，AI 辅助制作",
+    "license": "LICENSE.md",
+    "sha256": "287c66f44546e5418e906444ec8c10fa76500218db74ad702c9fb6245ed34dce"
+  },
+  {
+    "path": "rubric/matrix.mjs",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "按业务场景原创，AI 辅助制作",
+    "license": "LICENSE.md",
+    "sha256": "d03b3895ce8043d7da4dbe23432e9ea5187c26e8c1e32e63e476e795f641ae72"
+  },
+  {
+    "path": "rubric/replay.mjs",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "按业务场景原创，AI 辅助制作",
+    "license": "LICENSE.md",
+    "sha256": "949d543131406fa4c3850e81a29cf4a091ce184542d5941b31033d7b96b93d3f"
+  },
+  {
+    "path": "rubric/rules.test.mjs",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "按业务场景原创，AI 辅助制作",
+    "license": "LICENSE.md",
+    "sha256": "2086b4acfcf68f7929d0c314ab301d52ecceffd31e2a64aa3a1ead6fdcc80989"
+  },
+  {
+    "path": "rubric/session.mjs",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "按业务场景原创，AI 辅助制作",
+    "license": "LICENSE.md",
+    "sha256": "340aab63b98d440a914a90ae9daf065b06c6cebffe177e483ef4761e5b51909c"
+  },
+  {
+    "path": "rubric/uniqueness.md",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "按业务场景原创，AI 辅助制作",
+    "license": "LICENSE.md",
+    "sha256": "a024e246a40f9e1b45e027c6d0484a84aca0446d3401f49cd27a321a30df22c3"
+  },
+  {
+    "path": "verify.mjs",
+    "author": "交付方",
+    "version": "1.0.0",
+    "source": "按业务场景原创，AI 辅助制作",
+    "license": "LICENSE.md",
+    "sha256": "ba029a85ee45684bf2b34551ff0b973dbc3f4ff8e814d2439112d359397b7700"
+  }
+]
